@@ -8,7 +8,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Quartz Mølle" />
   <meta property="og:title" content="Quartz Mølle – Økologisk mel fra stenkværn" />
-  <meta property="og:description" content="Økologisk mel malet langsomt på kvarts-stenkværn i Herlufmagle. Hvede, rug og spelt af nordisk korn – køb online med levering eller afhent på møllen." />
+  <meta property="og:description" content="Quartz Mølle i Herlufmagle maler økologisk mel langsomt på kvarts-stenkværn. Hvede, rug og spelt af nordisk korn. Køb online med levering eller afhentning." />
   <meta property="og:image" content="https://www.quartzmolle.dk/images/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -18,7 +18,7 @@
   <link rel="icon" type="image/png" href="/images/favicon.png">
   <link rel="apple-touch-icon" href="/images/appletouchicon.png">
   <meta name="apple-mobile-web-app-title" content="Quartz Mølle" />
-  <meta name="description" content="Økologisk mel malet langsomt på kvarts-stenkværn i Herlufmagle. Hvede, rug og spelt af nordisk korn – køb online med levering eller afhent på møllen." />
+  <meta name="description" content="Quartz Mølle i Herlufmagle maler økologisk mel langsomt på kvarts-stenkværn. Hvede, rug og spelt af nordisk korn. Køb online med levering eller afhentning." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -345,7 +345,7 @@
         "@id": "https://www.quartzmolle.dk/#webpage",
         "url": "https://www.quartzmolle.dk/",
         "name": "Quartz Mølle – Økologisk mel fra stenkværn",
-        "description": "Økologisk mel malet langsomt på kvarts-stenkværn i Herlufmagle. Hvede, rug og spelt af nordisk korn – køb online med levering eller afhent på møllen.",
+        "description": "Quartz Mølle i Herlufmagle maler økologisk mel langsomt på kvarts-stenkværn. Hvede, rug og spelt af nordisk korn. Køb online med levering eller afhentning.",
         "isPartOf": { "@id": "https://www.quartzmolle.dk/#website" },
         "about": { "@id": "https://www.quartzmolle.dk/#organisation" },
         "hasPart": { "@id": "https://www.quartzmolle.dk/#hovedmenu" },
@@ -356,6 +356,7 @@
   </script>
 </head>
 <body>
+  <div data-nosnippet>
   <nav class="nav" id="nav">
     <a href="index.html" class="nav-logo" onclick="event.preventDefault(); window.scrollTo(0, 0); window.location.replace('index.html?r=' + Date.now());">
       <img src="images/logopng.png" alt="Quartz Mølle" class="brand-mark" />
@@ -374,8 +375,9 @@
       <span></span><span></span><span></span>
     </button>
   </nav>
+  </div>
 
-  <div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu" id="mobileMenu" data-nosnippet>
     <a href="index.html">Hjem</a>
     <a href="shop.html">Shop</a>
     <a href="forhandlere.html">Forhandlere</a>
@@ -520,7 +522,7 @@
     try { if (!localStorage.getItem('qm_korn_seen')) document.getElementById('nlTab').classList.remove('hidden'); }
     catch (e) { document.getElementById('nlTab').classList.remove('hidden'); }
   </script>
-  <div class="nl-modal" id="nlModal" role="dialog" aria-modal="true" aria-label="Vores korn">
+  <div class="nl-modal" id="nlModal" role="dialog" aria-modal="true" aria-label="Vores korn" data-nosnippet>
     <div class="nl-backdrop" data-nl-close></div>
     <div class="nl-card" tabindex="-1">
       <img class="nl-bg" src="images/kornart.jpg" alt="Vi har rent mel i posen – fra mark til mølle" loading="lazy" />
@@ -534,7 +536,7 @@
   </div>
 
   <footer class="footer">
-    <div class="footer-inner">
+    <div class="footer-inner" data-nosnippet>
       <img src="images/logopng.png" alt="Quartz Mølle" class="footer-logo" />
       <p>© 2026 Quartz Mølle · CVR 42117188 · Suså Landevej 101, 4160 Herlufmagle · <a href="mailto:hello@quartzmolle.dk">hello@quartzmolle.dk</a></p>
       <div class="footer-links">

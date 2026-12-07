@@ -537,6 +537,7 @@ function initJulestribe() {
   // ── Striben ──
   const stribe = el('div', 'qm-stribe');
   stribe.id = 'qm-stribe';
+  stribe.setAttribute('data-nosnippet', '');
   stribe.setAttribute('role', 'region');
   stribe.setAttribute('aria-label', T.navn);
   const tekst = el('p', 'qm-stribe-tekst');

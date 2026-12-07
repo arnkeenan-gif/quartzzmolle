@@ -1,45 +1,82 @@
-Samlet opdatering: Vores korn, ny footer, "til toppen"-pil og Safari-farver
+GOOGLETEKST - teksten under jeres resultater paa Google
+=======================================================
 
-Denne zip ERSTATTER korn.zip og farver.zip - den indeholder alt fra dem.
+HVAD ER DET?
+Google viste bunden af siden (CVR, adresse, menu) som tekst under
+jeres resultater. Med disse filer maa Google ikke laengere bruge
+menuen, toppen, bunden, julestriben eller knapperne som tekst, og
+hver side har faaet en beskrivelse, der begynder med "Quartz Moelle".
 
-FILER (samme mapper paa GitHub) - alle 17 skal op:
-  roden  : index.html      <- ny popup "Vores korn" i stedet for nyhedsbrevet
-           korn.html       <- NY side: artiklen "Saadan passer vi paa vores korn"
-           sitemap.xml     <- /korn tilfoejet, saa Google finder siden
-           shop.html, product.html, om.html, forhandlere.html
-                           <- "Vores korn" i footeren
-           locker.html, admin.html, packing.html, fufill.html
-                           <- Safari-farverettelsen
-  css    : style.css       <- popup-knappen, ny footer, pilen og farverettelsen
-  js     : main.js         <- navigationen scroller vaek + "til toppen"-pilen
-           i18n.js         <- artiklen og pilen paa engelsk
-  images : kornart.jpg, kornarten.jpg   <- popup-plakaten (dansk / engelsk)
-           footerland.jpg               <- det malede landskab i footeren
+Der er INTET paa selve hjemmesiden, der ser anderledes ud.
+(Eneste synlige aendring er den godkendte saetning i korn-artiklen:
+"... og sikrer, at vi har rent mel i posen.")
 
-Hver fil er bygget paa den version, der koerer live nu.
 
-POPUP
-Fanen hedder VORES KORN (OUR GRAIN paa engelsk). Popup'en viser en ny
-plakat i samme stil: "Fra mark til moelle - Vi kender vores korn".
-E-mailfeltet er erstattet af en "Laes mere"-knap til den nye side.
-Popup'en og fanen vises kun én gang: popup'en kommer af sig selv efter
-5 sekunder (eller hvis man trykker paa fanen foer), og naar den er lukket,
-forsvinder fanen og kommer ikke igen. Artiklen kan altid findes via
-"Vores korn" i footeren paa alle sider.
-OBS: nyhedsbrev-tilmeldingen fandtes kun i den gamle popup, saa der er
-ingen tilmelding til nyhedsbrevet paa siden efter denne opdatering.
+SAADAN UPLOADER DU
+------------------
+7 filer skal i den OEVERSTE mappe (hvor index.html ligger nu):
 
-FOOTER
-Malet landskab i samme stil og farver som logoet: indigo nattehimmel,
-maane, hvedebaelte og logoets moelle, der staar bag bakken ligesom i
-logoet.
-Gaelder alle sider.
+    index.html
+    shop.html
+    forhandlere.html
+    om.html
+    korn.html
+    product.html
+    sitemap.xml
 
-NAVIGATION PAA MOBIL
-Logo, kurv, sprog og menu bliver staaende oeverst og scroller vaek med
-siden. Naar man er scrollet ned, kommer en lille hvid pil i oeverste
-venstre hjoerne - et tryk foerer helt op. Produktsiden beholder sin faste
-blaa navigation, fordi kurv-ikonet dér viser, at varen er lagt i kurven.
+2 filer skal i mappen "js":
 
-Valgfrit: images/newsletter-art.jpg og newsletter-art-en.jpg bruges ikke
-laengere og kan slettes. Det goer ingen skade at lade dem ligge.
+    i18n.js
+    main.js
+
+VIGTIGT: Tryk foerst ind i mappen "js" paa GitHub, og upload
+i18n.js og main.js DERINDE. De maa ikke ligge i den oeverste mappe.
+
+Raekkefoelgen er ligegyldig. Hver fil virker for sig selv.
+Denne zip erstatter korntekst2.zip - den skal du ikke bruge.
+
+
+HVORNAAR KAN JEG SE DET PAA GOOGLE?
+-----------------------------------
+Google skifter foerst teksten, naar den har laest siderne igen.
+Det tager typisk fra et par dage til et par uger.
+
+Vil du skynde paa det: Gaa ind i Google Search Console, vaelg
+"URL-inspektion", indsaet adressen, og tryk "Anmod om indeksering".
+Goer det for disse fem:
+
+    https://www.quartzmolle.dk/
+    https://www.quartzmolle.dk/shop
+    https://www.quartzmolle.dk/forhandlere
+    https://www.quartzmolle.dk/om
+    https://www.quartzmolle.dk/korn
+
+
+DE NYE TEKSTER (det Google faar lov at vise)
+--------------------------------------------
+Forside:
+  Quartz Moelle i Herlufmagle maler oekologisk mel langsomt paa
+  kvarts-stenkvaern. Hvede, rug og spelt af nordisk korn. Koeb online
+  med levering eller afhentning.
+
+Alle produkter:
+  Quartz Moelles oekologiske mel fra stenkvaern: hvede, fuldkorn, rug
+  og spelt i poser fra 3 til 12,5 kg. Koeb online med levering -
+  eller afhent paa moellen.
+
+Forhandlere:
+  Quartz Moelles forhandlere: Find butikker og bagerier, der foerer
+  vores oekologiske mel fra stenkvaern. Se dem paa kortet - eller
+  koeb direkte i webshoppen.
+
+Vores korn:
+  Quartz Moelle koeber kun korn direkte fra oekologiske kornavlere,
+  som vi kender personligt - uden mellemled. Laes, hvor kornet til
+  vores mel kommer fra.
+
+Om os (uaendret - den virkede allerede):
+  Quartz Moelle maler oekologisk mel paa kvarts-stenkvaern ved kun
+  115 omdrejninger i minuttet. Laes om moellestenene, valsemoellen
+  fra 1949 og kornet bag melet.
+
+(Paa siden staar teksterne med rigtige ae, oe og aa.)

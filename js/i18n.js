@@ -302,6 +302,7 @@
     "Vi kender alle vores avlere personligt og har stor tillid til dem.": "We know all of our growers personally and trust them deeply.",
     "Vi har udvalgt dem, fordi de er dygtige økologiske landmænd, der brænder for deres håndværk – og fordi de selv har gode faciliteter til både at dyrke, håndtere og opbevare kornet sikkert.": "We chose them because they are skilled organic farmers who are passionate about their craft – and because they have good facilities of their own to grow, handle and store the grain safely.",
     "Det er vores – og landmændenes – fælles passion, der gør melet fra Quartz Mølle til noget helt særligt.": "It is our shared passion – ours and the farmers' – that makes the flour from Quartz Mølle something truly special.",
+    "Det er vores – og landmændenes – fælles passion, der gør melet fra Quartz Mølle til noget helt særligt og sikrer, at vi har rent mel i posen.": "It is our shared passion – ours and the farmers' – that makes the flour from Quartz Mølle something truly special and ensures that we have nothing to hide.",
     "Har du spørgsmål til vores korn, vores avlere eller vores mel? Skriv endelig til os.": "Do you have questions about our grain, our growers or our flour? Please do write to us.",
     "Skriv til os": "Write to us",
 
